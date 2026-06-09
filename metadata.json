@@ -1,0 +1,8 @@
+{
+  "name": "Health Tracker",
+  "description": "A sleek dark-mode health tracker to monitor daily nutrition, water intake, medication, steps, exercise, and sleep. Features real-time sync simulations, private data export, push notifications, community challenges, and personalized health insights powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

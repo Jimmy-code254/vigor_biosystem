@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-gray-950: #030712;
+    --color-gray-900: #111827;
+    --color-gray-800: #1f2937;
+    --color-gray-850: #1a2233;
+    --color-indigo-400: #818cf8;
+    --color-indigo-500: #6366f1;
+    --color-indigo-600: #4f46e5;
+  }
+
+  /* Reset default user selection text and remove mobile gray tap overlays */
+  * {
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(99, 102, 241, 0.2) rgba(17, 24, 39, 0.1);
+  }
+
+  /* Smooth scrolling experience */
+  html {
+    scroll-behavior: smooth;
+    background-color: #030712;
+  }
+
+  /* Compact, beautiful dark custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #030712;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4f46e5;
+  }
+}
+
+/* Custom layout helper to handle notches and virtual hardware safe spots */
+@utility safe-top {
+  padding-top: max(1.5rem, env(safe-area-inset-top, 24px));
+}
+
+@utility safe-bottom {
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom, 24px));
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;        /* Chrome, Safari and Opera */
+  }
+}

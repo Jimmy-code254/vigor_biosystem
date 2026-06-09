@@ -1,0 +1,24 @@
+{
+  "name": "Vigor Biosystem",
+  "short_name": "Vigor",
+  "description": "Clinical health tracker, daily habit routines, and wearable telemetry monitoring system.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "categories": ["medical", "health", "fitness"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
